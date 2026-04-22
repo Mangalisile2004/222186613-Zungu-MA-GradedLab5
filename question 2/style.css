@@ -1,0 +1,54 @@
+#output {
+      position: relative;
+      width: 350px;
+      height: 150px;
+      border: 2px solid #ccc;
+      margin-top: 20px;
+      overflow: auto;
+      background-color: #f9f9f9;
+    }
+    #output span {
+      position: absolute;
+      display: inline-block;
+    }
+    /* blend button */
+#blendBtn {
+  background-color: #28a745; /* Green */
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  font-size: 1em;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#blendBtn:hover {
+  background-color: #218838; /* Darker green on hover */
+}
+
+#blendBtn.disabled {
+  background-color: #6c757d; /* Gray when disabled */
+  cursor: not-allowed;
+}
+
+#applyStyleBtn{
+    background-color: #28a745; /* Green */
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  font-size: 1em;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+#applyStyleBtn:hover{
+    background-color: #218838;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
